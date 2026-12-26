@@ -67,14 +67,6 @@ Through this project, I gained practical experience in:
 - Analyzing business performance and identifying trends.
 - Presenting data through meaningful visualizations.
 
-## Dashboard Screenshots
-
-### Overall Analysis
-![Overall Analysis](images/overall-analysis.png)
-
-### Monthly Analysis
-![Monthly Analysis](images/monthly-analysis.png)
-
 ## Conclusion
 Working on this project helped me strengthen my Power BI and data analysis skills. It also gave me a better understanding of hospitality business operations, performance metrics, and the importance of data-driven decision-making.
 
