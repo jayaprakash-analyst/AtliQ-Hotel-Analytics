@@ -50,7 +50,7 @@ This view focuses on monthly revenue, booking trends, and overall business perfo
 - Key Performance Indicators by Property.
 
 ## Live Dashboard
-[Click here to view the Interactive Power BI Dashboard](PASTE_YOUR_POWER_BI_PUBLIC_LINK_HERE)
+[Click here to view the Interactive Power BI Dashboard](https://app.powerbi.com/groups/me/reports/4b535a22-c2b9-4f0a-8a51-17e9865b4e0f/9f6bfb81124aca892307?experience=power-bi)
 
 ## Tools & Technologies
 - **Power BI:** Dashboard development and data visualization.
