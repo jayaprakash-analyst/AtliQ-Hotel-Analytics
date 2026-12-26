@@ -78,5 +78,3 @@ Through this project, I gained practical experience in:
 ## Conclusion
 Working on this project helped me strengthen my Power BI and data analysis skills. It also gave me a better understanding of hospitality business operations, performance metrics, and the importance of data-driven decision-making.
 
-**Project Type:** Data Analysis & Business Intelligence  
-**Tool:** Microsoft Power BI
